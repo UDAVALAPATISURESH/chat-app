@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Chat App</title>
+  <link rel="stylesheet" href="../css/login.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <div class="screen">
+    <div class="header">
+      <div class="logo">
+        <i class="fas fa-comments"></i>
+        <h2>Chat App</h2>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="welcome-section">
+        <h1>Welcome Back!</h1>
+        <p class="info">
+          Sign in to continue to your account
+        </p>
+      </div>
+
+      <form id="loginForm">
+        <div class="field">
+          <i class="fas fa-envelope field-icon"></i>
+          <input
+            type="text"
+            id="loginEmail"
+            placeholder="Email or phone number"
+            required
+            autocomplete="username"
+          />
+        </div>
+
+        <div class="field">
+          <i class="fas fa-lock field-icon"></i>
+          <input
+            type="password"
+            id="loginPassword"
+            placeholder="Password"
+            required
+            autocomplete="current-password"
+          />
+        </div>
+
+        <div class="bottom">
+          <button type="button" id="loginBtn">
+            <span>Login</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="signup-link">
+          <p><a href="./forgotPassword.html" style="color: #667eea; text-decoration: none; font-weight: 600;">Forgot Password?</a></p>
+          <p>Don't have an account? <a href="./signUp.html">Create new account</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notification Container -->
+  <div id="notification-container"></div>
+
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.2.2/axios.min.js"
+    crossorigin="anonymous"
+  ></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

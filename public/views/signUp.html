@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - Chat App</title>
+  <link rel="stylesheet" href="../css/signUp.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <div class="screen">
+    <div class="header">
+      <div class="logo">
+        <i class="fas fa-comments"></i>
+        <h2>Chat App</h2>
+      </div>
+    </div>
+
+    <div class="content" id="container">
+      <div class="welcome-section">
+        <h1>Create Account</h1>
+        <p class="info">
+          Join us and start chatting with your friends
+        </p>
+      </div>
+
+      <form id="signupForm">
+        <div class="field">
+          <i class="fas fa-user field-icon"></i>
+          <input 
+            type="text" 
+            id="name" 
+            placeholder="Full name"
+            required 
+            autocomplete="name"
+          />
+        </div>
+
+        <div class="field">
+          <i class="fas fa-envelope field-icon"></i>
+          <input 
+            type="email" 
+            id="email" 
+            placeholder="Email address"
+            required 
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="field">
+          <i class="fas fa-phone field-icon"></i>
+          <input
+            type="text"
+            id="number"
+            placeholder="Phone number (10 digits)"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+            autocomplete="tel"
+          />
+        </div>
+
+        <div class="field">
+          <i class="fas fa-lock field-icon"></i>
+          <input 
+            type="password" 
+            id="signupPassword" 
+            placeholder="Password (min 6 characters)"
+            required
+            autocomplete="new-password" 
+          />
+        </div>
+
+        <div class="bottom">
+          <button type="button" id="signupBtn">
+            <span>Create Account</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="signup-link">
+          <p>Already have an account? <a href="./Login.html">Login</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notification Container -->
+  <div id="notification-container"></div>
+
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.2.2/axios.min.js"
+    crossorigin="anonymous"
+  ></script>
+  <script src="../js/signup.js"></script>
+</body>
+</html>
